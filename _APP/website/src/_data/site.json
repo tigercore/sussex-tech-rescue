@@ -25,5 +25,7 @@
   "payment": "Card, cash or bank transfer on the day. Invoices for businesses.",
   "dbs": "Fully DBS checked",
   "dropOff": "42 Commercial Road, Eastbourne",
+  "_showTickerNote": "Set to true to bring back the scrolling banner under the header on every page.",
+  "showTicker": false,
   "shortName": "Sussex"
 }

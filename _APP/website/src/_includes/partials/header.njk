@@ -38,7 +38,7 @@
     </nav>
   </div>
 </header>
-{%- if showTicker != false %}
+{%- if showTicker != false and site.showTicker != false %}
 <div class="ticker" aria-hidden="true">
   {%- set tickerItems = ["Home visits across East Sussex", "Remote help anywhere in the UK", (prices.hourly | gbp) + " an hour", prices.diagnosis, prices.noFixNoFee, "Price agreed before I start", site.dbs, "Eastbourne · Bexhill · Hastings · Battle"] %}
   <div class="ticker-track">
