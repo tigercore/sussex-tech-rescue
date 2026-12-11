@@ -1,7 +1,7 @@
 // Google reviews, fetched from the Google Places API each time the site is built.
 //
-// Netlify rebuilds the site once a day (netlify/functions/refresh-reviews.mjs), so new reviews
-// appear within a day without anyone touching the code. Visitors' browsers never contact Google:
+// Netlify rebuilds the site once a week (netlify/functions/refresh-reviews.mjs), so new reviews
+// appear within a week without anyone touching the code. Visitors' browsers never contact Google:
 // the reviews are baked into the page as plain HTML, so no cookies and no consent needed.
 //
 // Needs two environment variables (Netlify: Site configuration > Environment variables):
