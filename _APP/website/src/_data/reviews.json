@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "name": "Sarah Ashby",
+    "rating": 5,
+    "date": "November 2026",
+    "text": "I had a fantastic experience with this company. They very professional and sensitively live streamed a funeral service to Trinidad and the United States. The sound and picture quality was perfect and the link created worked without a hitch Amazing 😊😊",
+    "shortened": false,
+    "url": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r"
+  },
+  {
+    "name": "Sue Farndale",
+    "rating": 5,
+    "date": "November 2026",
+    "text": "In April 2026 I was struggling to arrange a funeral for my friend, Lynn, an exceptional musician and inspirational teacher. She had planned professional singers and young violinists were to play. Lynn originally came from Trinidad so family and…",
+    "shortened": true,
+    "url": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r"
+  },
+  {
+    "name": "Barry Town",
+    "rating": 5,
+    "date": "November 2026",
+    "text": "Very quick and great service. All problems solved in less than an hour. I highly recommend Ryan.",
+    "shortened": false,
+    "url": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r"
+  },
+  {
+    "name": "Luke Preece",
+    "rating": 5,
+    "date": "November 2026",
+    "text": "Ryan was incredibly helpful, kind and patient when helping my mother and auntie, I recommend him very highly, if you need help, get in touch with him!",
+    "shortened": false,
+    "url": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r"
+  },
+  {
+    "name": "Cassia Friello",
+    "rating": 5,
+    "date": "November 2026",
+    "text": "Ryan is incredibly knowledgeable when it comes to all things tech! I run a graphic and web design business, and he has helped me out on numerous occasions over the years with everything from website coding and hosting to DNS queries and general…",
+    "shortened": true,
+    "url": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r"
+  }
+]

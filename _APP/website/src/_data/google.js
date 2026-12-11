@@ -15,7 +15,7 @@ import fs from "node:fs";
 
 const CACHE_FILE = ".cache/google-reviews.json";
 const CACHE_HOURS = 6; // local only: stops `npm start` calling Google on every save
-const MAX_CHARS = 450; // longer reviews are shortened, with a link to read them in full
+const MAX_CHARS = 255; // about the length of a short review; longer reviews are shortened, with a link to read them in full
 
 const sample = {
   rating: 5,

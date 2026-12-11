@@ -423,6 +423,14 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .reviews-list .review-card blockquote:has(a)::after { content: none; }
 .reviews-list:has(> :only-child) .review-card { padding: 2rem 2.25rem; }
 .reviews-list:has(> :only-child) blockquote { font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.5; color: var(--color-primary); }
+/* Reviews card: shown until Google reviews are pulled in, links out to the Google listing */
+.reviews-cta { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.5rem; margin-top: 1.5rem; background: var(--color-tint); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.75rem 2rem; }
+.reviews-cta h3 { margin: 0 0 .35rem; }
+.reviews-cta p { margin: 0; }
+.reviews-cta-icon { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-accent); font-size: 1.9rem; line-height: 1; }
+.reviews-cta-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+@media (max-width: 860px) { .reviews-cta { grid-template-columns: auto 1fr; } .reviews-cta-actions { grid-column: 1 / -1; } }
+@media (max-width: 500px) { .reviews-cta { grid-template-columns: 1fr; padding: 1.5rem; } .reviews-cta-actions .btn { flex: 1 1 100%; } }
 .review-card figcaption { display: flex; align-items: center; gap: .75rem; }
 .review-card figcaption small { display: block; font-weight: 400; color: var(--color-muted); font-size: .9rem; }
 .review-initial { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--color-tint); border: 1px solid var(--color-surf); color: var(--color-primary); font-family: var(--font-heading); font-size: 1.2rem; }
