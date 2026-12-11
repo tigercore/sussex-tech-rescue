@@ -2,13 +2,14 @@
     src/_data/reviews.json are shown after them, e.g. ones sent by text or email.
     Until there are any to show, the section is a single card linking to the Google listing
     (site.googleReviews), so the "Reviews" link in the main nav always has somewhere to land. -#}
-{#- Hand-copied reviews in reviews.json are Google reviews too, so once the API is switched on,
-    empty reviews.json (to []) or they'll show twice. Same for the rating in site.json. -#}
+{#- With the Featurable feed (FEATURABLE_WIDGET_ID), hand-copied reviews the feed already shows are
+    dropped by name (google.extra), so reviews.json can stay as a fallback. With the Places API,
+    empty reviews.json (to []) or they'll show twice. -#}
 {%- set googleReviews = google.reviews if (google and google.reviews) else [] %}
 {%- if google and google.rating %}{% set summary = google %}
 {%- elif site.googleRating %}{% set summary = { rating: site.googleRating, count: site.googleReviewCount, url: site.googleReviews, writeUrl: site.googleWriteReview } %}
 {%- else %}{% set summary = false %}{% endif %}
-{%- set allReviews = googleReviews.concat(reviews) %}
+{%- set allReviews = googleReviews.concat(google.extra if (google and google.extra) else reviews) %}
 <section class="section" id="reviews" aria-labelledby="reviews-heading">
   <div class="container">
     <p class="eyebrow">Kind words</p>

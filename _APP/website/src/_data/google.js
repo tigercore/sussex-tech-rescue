@@ -71,8 +71,61 @@ function readCache(maxHours) {
   return null;
 }
 
+// Free route (no Google Cloud card): Featurable (featurable.com) reads the Google Business Profile
+// and serves the reviews as a public JSON feed, refreshed by them every 48 hours. Set
+// FEATURABLE_WIDGET_ID (Featurable: widget > Embed > API) in Netlify and it takes priority.
+const site = JSON.parse(fs.readFileSync(new URL("./site.json", import.meta.url), "utf8"));
+const handCopied = JSON.parse(fs.readFileSync(new URL("./reviews.json", import.meta.url), "utf8"));
+
+async function fromFeaturable(id) {
+  const res = await fetch(`https://api.featurable.com/v1/widgets/${encodeURIComponent(id)}`, {
+    signal: AbortSignal.timeout(10000),
+  });
+  if (!res.ok) throw new Error(`${res.status} ${(await res.text()).slice(0, 300)}`);
+  const body = await res.json();
+  if (!body.success || !Array.isArray(body.reviews)) throw new Error("feed answered without reviews");
+  const url = site.googleReviews;
+  const reviews = body.reviews
+    .map((r) => ({ r, text: (r.comment || "").trim() }))
+    // Written reviews only, any star rating (see the note in tidy() below)
+    .filter(({ r, text }) => text && !r.reviewer?.isAnonymous)
+    .sort((a, b) => new Date(b.r.createTime || 0) - new Date(a.r.createTime || 0))
+    .map(({ r, text }) => ({
+      name: r.reviewer?.displayName || "A Google reviewer",
+      rating: r.starRating,
+      date: r.createTime ? new Date(r.createTime).toLocaleDateString("en-GB", { month: "long", year: "numeric" }) : "",
+      url,
+      ...shorten(text),
+    }));
+  const names = new Set(reviews.map((r) => r.name.toLowerCase()));
+  return {
+    rating: body.averageRating || null,
+    count: body.totalReviewCount || 0,
+    url,
+    writeUrl: site.googleWriteReview || url,
+    reviews,
+    // Reviews typed into reviews.json that the feed doesn't already show (e.g. sent by text)
+    extra: handCopied.filter((r) => !names.has((r.name || "").toLowerCase())),
+  };
+}
+
 export default async function () {
   if (process.env.REVIEWS_PREVIEW) return sample;
+
+  const featurableId = process.env.FEATURABLE_WIDGET_ID;
+  if (featurableId) {
+    try {
+      const data = await fromFeaturable(featurableId);
+      if (data.reviews.length && data.rating) {
+        console.log(`[google reviews] Featurable: ${data.count} ratings, ${data.reviews.length} written reviews shown`);
+        return data;
+      }
+      console.warn("[google reviews] Featurable feed was empty, using the hand-copied reviews");
+    } catch (err) {
+      console.warn(`[google reviews] Featurable feed failed, using the hand-copied reviews: ${err.message}`);
+    }
+    return null;
+  }
 
   const key = process.env.GOOGLE_PLACES_API_KEY;
   const placeId = process.env.GOOGLE_PLACE_ID;
