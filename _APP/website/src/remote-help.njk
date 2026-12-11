@@ -43,7 +43,7 @@ description: Fast remote computer support using Splashtop SOS or TeamViewer Quic
       <div class="platforms">
         {%- for p in tool.platforms %}
         <div class="platform">
-          <strong>{{ p.label }}</strong>
+          <strong>{% if p.icon %}{% icon p.icon %}{% endif %}{{ p.label }}</strong>
           {% if p.url %}<a href="{{ p.url }}" rel="noopener" target="_blank">Download for {{ p.label }}</a>{% else %}<span>{{ p.hint }}</span>{% endif %}
         </div>
         {%- endfor %}

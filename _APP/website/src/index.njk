@@ -26,14 +26,16 @@ description: Need computer help at home in Eastbourne, Bexhill or Hastings? Frie
   </div>
 </section>
 
-<div class="strap">
-  <ul>
-    <li>{% icon "monitor-smartphone" %} Hardware</li>
-    <li>{% icon "wifi" %} Software</li>
-    <li>{% icon "wrench" %} Problems</li>
-    <li>{% icon "lightbulb" %} Solutions</li>
-  </ul>
-</div>
+<section class="devices" aria-labelledby="devices-heading">
+  <div class="container">
+    <h2 id="devices-heading" class="devices-title">Whatever you've got, I can help with it</h2>
+    <ul class="device-list">
+      {%- for d in devices %}
+      <li>{% icon d.icon %}<strong>{{ d.name }}</strong><span>{{ d.detail }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
 
 <div class="price-strip">
   Just <strong>{{ prices.hourly | gbp }}</strong> an hour. {{ prices.diagnosis }}. {{ prices.noFixNoFee }}.
