@@ -92,7 +92,8 @@
     "url": "/business-it-support/",
     "icon": "briefcase",
     "blurb": "Pay-as-you-go IT support for small businesses, with no contracts.",
-    "secondary": true
+    "secondary": true,
+    "unlisted": true
   },
   {
     "slug": "web",
@@ -100,6 +101,7 @@
     "url": "/web-design-local-seo/",
     "icon": "globe",
     "blurb": "A website that brings in customers, and help getting Google to notice you.",
-    "secondary": true
+    "secondary": true,
+    "unlisted": true
   }
 ]

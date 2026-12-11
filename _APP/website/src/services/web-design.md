@@ -1,5 +1,6 @@
 ---
 permalink: /web-design-local-seo/
+noindex: true
 title: Web design and local SEO for businesses in Eastbourne and Bexhill
 description: Fast, mobile-friendly websites and local SEO for small businesses in Eastbourne, Bexhill, Hastings and East Sussex. Get found on Google by local customers.
 eyebrow: Web design and local SEO

@@ -1,5 +1,6 @@
 ---
 permalink: /business-it-support/
+noindex: true
 title: IT support in Eastbourne for small businesses
 description: Pay-as-you-go IT support for small businesses, shops, offices and trades in Eastbourne, Bexhill and Hastings. No contracts or monthly fees.
 eyebrow: Small business IT

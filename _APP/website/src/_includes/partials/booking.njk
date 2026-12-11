@@ -54,7 +54,7 @@
             <option>Printer</option>
             <option>TV or streaming</option>
             <option>Virus or scam</option>
-            {%- for s in services %}{% if s.slug != "scams" %}<option{% if formProblem == s.label %} selected{% endif %}>{{ s.label }}</option>{% endif %}{% endfor %}
+            {%- for s in services %}{% if s.slug != "scams" and (not s.unlisted or formProblem == s.label) %}<option{% if formProblem == s.label %} selected{% endif %}>{{ s.label }}</option>{% endif %}{% endfor %}
             <option>Something else</option>
           </select>
         </div>
