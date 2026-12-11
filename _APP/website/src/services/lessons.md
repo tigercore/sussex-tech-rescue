@@ -19,7 +19,7 @@ showDbs: true
 ctaLabel: Book a lesson
 bookFixedProblem: true
 photo: { name: "family", alt: "Ryan at a customer's kitchen table, pointing out something on her laptop", caption: "Your device, your pace" }
-chips: ["One-to-one", "At your home or office", "Notes to keep"]
+chips: ["One-to-one", "At your home or office", "A printed guide to keep"]
 problemsHeading: Things people ask me to teach
 problems:
   - { icon: "smartphone", title: "Phones and tablets", text: "iPhone, iPad or Android: the buttons, the settings, the apps, and how to change the settings that get in your way." }
@@ -44,14 +44,14 @@ faqs:
   - q: "Can you teach me on my own device?"
     a: "Yes, and that's the best way. You learn on the exact phone, tablet or computer you'll be using after I've gone."
   - q: "Will I remember it all?"
-    a: "Probably not, and that's fine. I leave simple written notes, and you can ring me if you get stuck."
+    a: "Probably not all of it, and that's completely fine. After your lesson I'll put together a printed step-by-step guide made for you, showing exactly what you'll see on your own phone, tablet or computer, in the words we used together. So if you forget a step, it's all there in front of you and you won't get lost again. And if you're still stuck, just give me a ring."
 ---
 ## How lessons work
 
 1. **Tell me what you want to learn.** Big or small, from "how do I send a photo" to "teach me Excel".
 2. **I come to you.** Lessons happen on your own device, at your own table, at your own pace.
 3. **You do the clicking.** I explain, you try it. That's how it sticks.
-4. **Notes to keep.** I leave simple step-by-step notes for later.
+4. **A printed guide to keep.** I put together a step-by-step guide that matches exactly what's on your own device, so you can find your way again whenever you need it.
 
 ## Let's talk about what you need
 
