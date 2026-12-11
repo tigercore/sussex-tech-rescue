@@ -91,7 +91,8 @@ async function fromFeaturable(id) {
     .filter(({ r, text }) => text && !r.reviewer?.isAnonymous)
     .sort((a, b) => new Date(b.r.createTime || 0) - new Date(a.r.createTime || 0))
     .map(({ r, text }) => ({
-      name: r.reviewer?.displayName || "A Google reviewer",
+      // Capitalise each word ("Sarah ashby" -> "Sarah Ashby")
+      name: (r.reviewer?.displayName || "A Google reviewer").replace(/(^|[\s-])(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase()),
       rating: r.starRating,
       date: r.createTime ? new Date(r.createTime).toLocaleDateString("en-GB", { month: "long", year: "numeric" }) : "",
       url,
