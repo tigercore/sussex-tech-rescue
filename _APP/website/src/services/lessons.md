@@ -4,7 +4,7 @@ title: Computer lessons at home in Eastbourne and Bexhill, one-to-one
 description: One-to-one computer, phone and tablet lessons at home in Eastbourne, Bexhill and Hastings, for beginners and older learners. Plain English, at your own pace.
 eyebrow: Tech lessons
 heading: One-to-one tech lessons at home. No homework.
-lede: Want to actually understand the thing, not just have it fixed? I'll sit with you at your kitchen table (or your office) and teach you, one-to-one, in plain English, at whatever pace suits you. Complete beginners and older learners are very welcome.
+lede: Want to feel confident with your phone, tablet or computer? I'll sit with you at your kitchen table (or your office) and teach you, one-to-one, in plain English, at whatever pace suits you. Complete beginners and older learners are very welcome.
 formProblem: Tech lessons
 bookHeading: Tell me what you'd like to learn
 bookIntro:
@@ -14,6 +14,11 @@ bookMessageLabel: What would you like to learn?
 bookPlaceholder: "Write it however you like. For example: I'd like to video call my grandchildren and keep my photos safe"
 showPricing: false
 showReviews: false
+showTicker: false
+showDbs: true
+ctaLabel: Book a lesson
+bookFixedProblem: true
+photo: { name: "family", alt: "Ryan at a customer's kitchen table, pointing out something on her laptop", caption: "Your device, your pace" }
 chips: ["One-to-one", "At your home or office", "Notes to keep"]
 problemsHeading: Things people ask me to teach
 problems:
@@ -23,9 +28,15 @@ problems:
   - { icon: "package", title: "Selling online", text: "eBay and Facebook Marketplace: photos, listings, postage and getting paid, safely." }
   - { icon: "message-circle", title: "Social media", text: "Facebook, Instagram and WhatsApp groups, set up sensibly with the privacy settings that matter." }
   - { icon: "shield-check", title: "Staying safe online", text: "Spotting scams, strong passwords, safe shopping and banking. The essentials for staying secure." }
+reassure:
+  quote: "Ask me anything. There's no such thing as a silly question."
+  paragraphs:
+    - "Lots of people tell me they feel they've been left behind, or that they've asked the family so many times they don't like to ask again. That's completely normal. Technology changes quickly, and it catches everyone out."
+    - "In a lesson, nothing is too basic and nothing gets rushed. If you'd like me to show you again, I'll happily show you again, as many times as it takes, until it makes sense."
+  photo: { name: "hands", alt: "Ryan sitting with a customer on her sofa, showing her how to use her phone", caption: "Explained as many times as you like" }
 faqs:
   - q: "I'm a complete beginner. Is that OK?"
-    a: "More than OK. Plenty of my lessons start with switching it on. There's no such thing as a silly question."
+    a: "More than OK. Plenty of my lessons start with switching it on, and we go from there at your pace."
   - q: "How long is a lesson?"
     a: "Whatever suits you. Most people find an hour about right, but some like a shorter session, or a longer one with a cup of tea in the middle. We'll work out what's best when we talk."
   - q: "How much do lessons cost?"

@@ -398,7 +398,19 @@ h3, .h3 { font-size: 1.4rem; font-weight: 600; letter-spacing: 0; }
 .hand { line-height: 1.1; font-family: var(--font-hand); font-style: normal; font-weight: 400; font-size: 1.6rem; color: var(--color-accent); }
 .signoff { font-family: var(--font-hand); font-style: normal; font-weight: 400; font-size: 2.3rem; line-height: 1; color: var(--color-accent); margin: .2rem 0 1.2rem; transform: rotate(-3deg); transform-origin: left; }
 @media (prefers-reduced-motion: reduce) { .signoff { transform: none; } }
+/* Reassurance quote on a service page (Tech lessons): centred, no photo */
+.reassure { text-align: center; }
+.reassure .container.narrow { max-width: 720px; }
+.reassure-photo { text-align: left; }
+.reassure-photo .reassure-quote { padding-top: 0; }
+.reassure-photo .reassure-quote::before { content: "“"; position: static; transform: none; font-size: inherit; color: inherit; }
+.reassure-photo .reassure-quote::after { content: "”"; }
+.reassure-quote { position: relative; font-style: italic; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.2; color: var(--color-primary); margin: 0 0 1.25rem; padding-top: 2.2rem; }
+.reassure-quote::before { content: "“"; position: absolute; top: -.6rem; left: 50%; transform: translateX(-50%); font-size: 4.5rem; line-height: 1; color: var(--color-accent); font-style: normal; }
+.reassure p:not(.reassure-quote) { font-size: 1.1rem; color: var(--color-text, inherit); }
 .quote-big { font-family: var(--font-body); line-height: 1.15; color: var(--color-primary); margin: 0 0 1rem; font-style: italic; font-weight: 400; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
+/* "No silly question" quotes (homepage and Tech lessons) use the handwriting font */
+.quote-big, .reassure-quote { font-family: var(--font-hand); font-style: normal; font-weight: 400; line-height: 1.1; font-size: clamp(2rem, 4vw, 2.8rem); }
 /* Hand-drawn wave between sections */
 .doodle-wave { height: 22px; max-width: 220px; margin: 0 auto 3rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 22'%3E%3Cpath d='M3 12c12-9 22-9 33 0s22 8 34-1 22-8 33 1 23 8 34-1 22-9 33 0 22 9 32 1' fill='none' stroke='%23b4553a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
 

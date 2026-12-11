@@ -1,6 +1,7 @@
 {#- Set formProblem / formTown before including to preselect options.
     A page can reword this panel with bookHeading, bookIntro (a list of paragraphs, HTML allowed),
-    bookMessageLabel and bookPlaceholder in its front matter. -#}
+    bookMessageLabel and bookPlaceholder in its front matter. bookFixedProblem: true hides the
+    "What do you need help with?" list and sends formProblem instead. -#}
 <section class="section section-sea" id="book" aria-labelledby="book-heading">
   <div class="container book-grid">
     <div class="book-intro">
@@ -41,6 +42,9 @@
             <option>Somewhere else</option>
           </select>
         </div>
+        {%- if bookFixedProblem %}
+        <input type="hidden" name="problem" value="{{ formProblem }}">
+        {%- else %}
         <div class="field">
           <label for="f-problem-{{ page.fileSlug }}">What do you need help with?</label>
           <select id="f-problem-{{ page.fileSlug }}" name="problem">
@@ -54,6 +58,7 @@
             <option>Something else</option>
           </select>
         </div>
+        {%- endif %}
       </div>
       <div class="field">
         <label for="f-when-{{ page.fileSlug }}">When suits you?</label>

@@ -33,10 +33,43 @@ layout: layouts/base.njk
 </section>
 {% endif %}
 
+{% if reassure %}
+{#- Optional reassurance quote between the cards and the main text: reassure: { quote, paragraphs, photo: { name, alt, caption } } #}
+<section class="section reassure{% if reassure.photo %} reassure-photo{% endif %}" aria-labelledby="reassure-heading">
+  <div class="container {% if reassure.photo %}split{% else %}narrow{% endif %}">
+    {%- if reassure.photo %}
+    <figure class="snap snap-right">
+      {% photo reassure.photo.name, reassure.photo.alt, "landscape" %}
+      {%- if reassure.photo.caption %}<figcaption>{{ reassure.photo.caption }}</figcaption>{% endif %}
+    </figure>
+    {%- endif %}
+    <div>
+      <p class="reassure-quote" id="reassure-heading">{{ reassure.quote }}</p>
+      {%- for para in reassure.paragraphs %}
+      <p>{{ para }}</p>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section section-tint">
+  {%- if photo %}
+  {#- Optional photo beside the main text: photo: { name, alt, caption } in front matter. #}
+  <div class="container split">
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+    <figure class="snap">
+      {% photo photo.name, photo.alt, "landscape" %}
+      {%- if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure>
+  </div>
+  {%- else %}
   <div class="container narrow prose">
     {{ content | safe }}
   </div>
+  {%- endif %}
 </section>
 
 {% if showPricing != false %}{% include "partials/pricing.njk" %}{% endif %}

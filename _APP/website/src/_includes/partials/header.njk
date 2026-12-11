@@ -1,7 +1,9 @@
 <div class="topbar">
   <div class="container topbar-inner">
     <span>{{ site.hours }}</span>
+    {%- if showTicker != false %}
     <a href="/remote-help/">Need help right now? Try remote help</a>
+    {%- endif %}
     <a href="tel:{{ site.phoneLink }}" class="topbar-phone">{{ site.phone }}</a>
   </div>
 </div>
@@ -36,9 +38,11 @@
     </nav>
   </div>
 </header>
+{%- if showTicker != false %}
 <div class="ticker" aria-hidden="true">
   {%- set tickerItems = ["Home visits across East Sussex", "Remote help anywhere in the UK", (prices.hourly | gbp) + " an hour", prices.diagnosis, prices.noFixNoFee, "Price agreed before I start", site.dbs, "Eastbourne · Bexhill · Hastings · Battle"] %}
   <div class="ticker-track">
     {%- for g in [1, 2] %}<div class="ticker-group">{% for t in tickerItems %}<span>{{ t }}</span><span class="star">★</span>{% endfor %}</div>{% endfor %}
   </div>
 </div>
+{%- endif %}
