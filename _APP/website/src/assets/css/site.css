@@ -367,7 +367,7 @@ h3, .h3 { font-size: 1.4rem; font-weight: 600; letter-spacing: 0; }
 .footer-minor { font-size: .92rem; }
 .brand-footer { display: inline-block; margin-bottom: .5rem; }
 .brand-footer .logo-mark { height: 120px; }
-.footer-tm { font-size: .8rem; opacity: .8; margin: .5rem 0 0; }
+.trademarks { font-size: .9rem; color: var(--color-muted); max-width: 760px; }
 .footer-base { border-top: 1px solid rgba(255,255,255,.15); margin-top: 2rem; padding-top: 1.25rem; font-size: .9rem; }
 
 /* Mobile contact bar */
