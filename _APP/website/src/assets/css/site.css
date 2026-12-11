@@ -8,9 +8,9 @@
 @font-face { font-family: "Söhne"; src: url("/assets/fonts/soehne-RegularItalic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Söhne"; src: url("/assets/fonts/soehne-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Söhne"; src: url("/assets/fonts/soehne-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: "Parkly"; src: url("/assets/fonts/ParklySoft-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("/assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("/assets/fonts/source-serif-4-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Ships Whistle"; src: url("/assets/fonts/ShipsWhistleBoldItalicRough-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Paint Factory"; src: url("/assets/fonts/PaintFactoryBold-Bold.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 
 :root {
   /* Brand colours */
@@ -42,9 +42,9 @@
 
   /* Type */
   --font-body: "Söhne", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-heading: "Parkly", "Arial Narrow", system-ui, sans-serif;   /* single weight: keep headings at 400 */
+  --font-heading: "Source Serif 4", Georgia, "Times New Roman", serif;   /* 600 and 700 weights loaded */
   --font-hand: "Ships Whistle", "Bradley Hand", "Segoe Print", cursive;   /* signature and small handwritten notes only */
-  --font-label: "Paint Factory", "Arial Narrow", system-ui, sans-serif;   /* small uppercase labels */
+  --font-label: "Source Serif 4", Georgia, "Times New Roman", serif;   /* small labels, sentence case */
   --font-size-base: 1.125rem;
 
   /* Shape */
@@ -73,11 +73,11 @@ p { margin: 0 0 1em; }
 p, li, blockquote, figcaption, summary { text-wrap: pretty; }
 :focus-visible { outline: 3px solid var(--color-secondary); outline-offset: 2px; }
 
-/* Headings. Parkly is a condensed display face with one weight, so headings stay at 400 and get a little extra size and air */
-h1, h2, h3, .h3 { font-family: var(--font-heading); font-weight: 400; color: var(--color-primary); line-height: 1.15; margin: 0 0 0.5em; text-wrap: balance; }
-h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); line-height: 1; letter-spacing: .01em; }
-h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); letter-spacing: .01em; }
-h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
+/* Headings: Source Serif 4, a traditional newspaper-style serif that is easy for older readers */
+h1, h2, h3, .h3 { font-family: var(--font-heading); font-weight: 700; color: var(--color-primary); line-height: 1.15; margin: 0 0 0.5em; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.1; letter-spacing: 0; }
+h2 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); letter-spacing: 0; }
+h3, .h3 { font-size: 1.4rem; font-weight: 600; letter-spacing: 0; }
 .section h2 { margin-bottom: .7em; }
 
 .container { width: min(100% - 2rem, var(--container)); margin-inline: auto; }
@@ -87,7 +87,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .skip-link:focus { left: 1rem; }
 .small { font-size: .9rem; color: var(--color-muted); }
 /* Small uppercase label above a heading */
-.eyebrow { display: inline-block; margin-bottom: .9rem; background: transparent; color: var(--color-secondary); padding: 0; border-radius: 0; text-transform: uppercase; font-family: var(--font-label); font-weight: 400; letter-spacing: .08em; font-size: 1rem; }
+.eyebrow { display: inline-block; margin-bottom: .9rem; background: transparent; color: var(--color-secondary); padding: 0; border-radius: 0; font-family: var(--font-label); font-weight: 700; letter-spacing: 0; font-size: 1rem; }
 .lede { font-size: 1.25rem; color: var(--color-muted); }
 .section-lede { max-width: 640px; color: var(--color-muted); }
 
@@ -132,7 +132,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .logo-mark { display: block; height: 84px; width: auto; transition: transform .2s ease; }
 .brand-mark { display: block; height: 48px; width: auto; transition: transform .2s ease; }
 .brand:hover .brand-mark { transform: rotate(-6deg); }
-.brand-name { font-family: var(--font-heading); font-weight: 400; letter-spacing: 0; color: var(--color-primary); font-size: 1.45rem; line-height: 1; }
+.brand-name { font-family: var(--font-heading); font-weight: 700; letter-spacing: 0; color: var(--color-primary); font-size: 1.45rem; line-height: 1; }
 .brand-name small { display: block; font-family: var(--font-body); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--color-secondary); margin-top: .2rem; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; }
 .site-nav > ul { display: flex; align-items: center; gap: .25rem; }
@@ -193,16 +193,26 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 /* Rotating gadget word in the homepage headline */
 .rotate-word { display: block; color: var(--color-secondary); transition: opacity .3s ease; }
 /* Friendly line under the homepage H1 */
-.hero-tag { font-family: var(--font-heading); font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.15; color: var(--color-primary); margin: 0 0 1rem; }
+.hero-tag { font-family: var(--font-heading); font-weight: 700; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.15; color: var(--color-primary); margin: 0 0 1rem; }
 .rotate-word.is-out { opacity: 0; }
 .chips { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .chips li { background: transparent; padding: .2rem .2rem; font-size: 1rem; font-weight: 700; color: var(--color-primary); margin-right: .8rem; }
 .chips li::before { content: ""; display: inline-block; width: 1.25rem; height: 1.25rem; margin-right: .4rem; vertical-align: -0.2rem; border-radius: 50%; background: var(--color-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 70% no-repeat; }
 
 /* Strap of categories under the hero */
+/* Devices band (homepage): plain device icons with the names people know. Generic icons only, no company logos (see footer trademark line). */
+.devices { background: var(--color-secondary); color: #fff; padding: 1.75rem 0 2rem; }
+.devices-title { font-family: var(--font-body); font-weight: 700; font-size: 1.35rem; letter-spacing: 0; text-align: center; color: #fff; margin: 0 0 1.25rem; }
+.device-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 1rem; max-width: 960px; margin: 0 auto; text-align: center; }
+.device-list li { display: flex; flex-direction: column; align-items: center; gap: .15rem; line-height: 1.3; }
+.device-list svg { width: 44px; height: 44px; color: #fff; margin-bottom: .4rem; stroke-width: 1.6; }
+.device-list strong { font-size: 1.15rem; }
+.device-list span { font-size: .95rem; opacity: .9; }
+@media (max-width: 600px) { .device-list { grid-template-columns: repeat(2, 1fr); } }
+
 .strap { background: var(--color-secondary); color: #fff; }
 .strap ul { list-style: none; margin: 0 auto; padding: .9rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2rem; max-width: var(--container); }
-.strap li { display: flex; align-items: center; gap: .5rem; font-family: var(--font-label); font-weight: 400; font-size: 1.3rem; letter-spacing: .05em; text-transform: uppercase; }
+.strap li { display: flex; align-items: center; gap: .5rem; font-family: var(--font-label); font-weight: 700; font-size: 1.3rem; letter-spacing: 0; }
 .strap svg { width: 22px; height: 22px; color: #fff; }
 
 .price-strip { background: var(--color-primary); color: #fff; text-align: center; padding: 1.1rem 1rem; font-size: 1.15rem; font-weight: 400; }
@@ -225,13 +235,13 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .review-card { margin: 0; }
 .review-card blockquote { margin: 0 0 1rem; font-style: italic; }
 .review-card figcaption { font-weight: 700; color: var(--color-primary); }
-.badge { display: inline-block; align-self: flex-start; padding: .2rem .7rem; border-radius: 999px; margin-bottom: .6rem; background: var(--color-coral-soft); color: #8a3f2a; font-family: var(--font-label); font-weight: 400; letter-spacing: .08em; font-size: 1rem; }
+.badge { display: inline-block; align-self: flex-start; padding: .2rem .7rem; border-radius: 999px; margin-bottom: .6rem; background: var(--color-coral-soft); color: #8a3f2a; font-family: var(--font-label); font-weight: 700; letter-spacing: 0; font-size: 1rem; }
 .callout { background: var(--color-sand); border-left: 6px solid var(--color-secondary); padding: 1.25rem 1.5rem; border-radius: var(--radius-small); margin: 1.5rem 0; }
 
 /* Steps */
 .steps { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
 .steps li { border-radius: var(--radius); padding: 1.75rem; background: var(--color-surface); border: 1px solid var(--color-border); }
-.step-num { display: inline-grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; font-family: var(--font-heading); font-weight: 400; letter-spacing: 0; font-size: 1.5rem; margin-bottom: 1rem; border: 1px solid #e7bfae; background: var(--color-coral-soft); color: #8a3f2a; }
+.step-num { display: inline-grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; font-family: var(--font-heading); font-weight: 700; letter-spacing: 0; font-size: 1.5rem; margin-bottom: 1rem; border: 1px solid #e7bfae; background: var(--color-coral-soft); color: #8a3f2a; }
 /* "Drop it round" note under the three steps */
 .drop-off { display: flex; gap: 1rem; align-items: flex-start; margin-top: 2rem; background: var(--color-coral-soft); border-left-color: var(--color-accent); }
 .drop-off .card-icon { color: var(--color-accent); margin: .15rem 0 0; }
@@ -244,7 +254,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .price-card { display: flex; flex-direction: column; }
 .price-card .btn { margin-top: auto; align-self: flex-start; }
 .price-card-featured { border: 2px solid var(--color-secondary); background: linear-gradient(180deg, var(--color-tint), #fff 45%); }
-.price { font-family: var(--font-heading); font-size: 3.2rem; font-weight: 400; letter-spacing: 0; color: var(--color-primary); margin: 0 0 .5rem; }
+.price { font-family: var(--font-heading); font-size: 3.2rem; font-weight: 700; letter-spacing: 0; color: var(--color-primary); margin: 0 0 .5rem; }
 .price span { font-size: 1rem; font-weight: 600; color: var(--color-muted); }
 .ticks { list-style: none; padding: 0; margin: 0 0 1.25rem; }
 .ticks li { padding-left: 1.6rem; position: relative; margin-bottom: .35rem; }
@@ -289,7 +299,8 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .tool-card.primary { border: 3px solid var(--color-secondary); }
 .platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; margin-top: 1rem; }
 .platform { background: var(--color-tint); border-radius: var(--radius-small); padding: .9rem 1rem; }
-.platform strong { display: block; color: var(--color-primary); }
+.platform strong { display: flex; align-items: center; gap: .5rem; color: var(--color-primary); }
+.platform strong svg { width: 26px; height: 26px; color: var(--color-secondary); flex: none; }
 
 /* ---------- Compare: a clear but calm "me" vs "the other lot" ---------- */
 .compare { display: grid; grid-template-columns: 1fr 1fr; margin-top: 1.5rem; align-items: center; gap: 2rem; }
@@ -301,7 +312,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .compare-col li { display: flex; gap: .7rem; align-items: flex-start; padding: .55rem 0; border-top: 1px solid rgba(15,61,71,.08); }
 .compare-col li:first-child { border-top: 0; }
 .compare-col li svg { flex: 0 0 22px; width: 22px; height: 22px; margin-top: .2rem; border-radius: 50%; padding: 3px; color: #fff !important; }
-.compare-tag { position: absolute; top: -.85rem; left: 1.25rem; margin: 0; display: inline-flex; align-items: center; gap: .4rem; padding: .2rem .75rem; border-radius: 999px; text-transform: uppercase; color: #fff; font-family: var(--font-label); font-weight: 400; letter-spacing: .08em; font-size: 1rem; }
+.compare-tag { position: absolute; top: -.85rem; left: 1.25rem; margin: 0; display: inline-flex; align-items: center; gap: .4rem; padding: .2rem .75rem; border-radius: 999px; color: #fff; font-family: var(--font-label); font-weight: 700; letter-spacing: 0; font-size: 1rem; }
 .compare-tag svg { width: 1em; height: 1em; color: #fff !important; }
 /* The "me" box leads: bigger, stronger and lifted; the alternative sits back */
 .compare-yes { background: #e6f2ec; border: 3px solid var(--color-yes); box-shadow: 0 14px 36px rgba(43, 110, 79, .22); padding: 3rem 2.2rem 2.2rem; font-size: 1.12em; }
@@ -323,7 +334,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .booking-form { background: var(--color-surface); color: var(--color-text); border-radius: var(--radius); padding: 1.75rem; box-shadow: var(--shadow); }
 .booking-form .small { color: var(--color-muted); margin-top: .75rem; }
 .booking-form fieldset { border: 0; padding: 0; margin: 0 0 .5rem; }
-.booking-form legend { font-family: var(--font-heading); font-weight: 400; letter-spacing: 0; color: var(--color-primary); font-size: 1.1rem; margin-bottom: .6rem; }
+.booking-form legend { font-family: var(--font-heading); font-weight: 700; letter-spacing: 0; color: var(--color-primary); font-size: 1.1rem; margin-bottom: .6rem; }
 .field { margin-bottom: 1rem; flex: 1; }
 .field-row { display: flex; gap: 1rem; }
 @media (max-width: 560px) { .field-row { flex-direction: column; gap: 0; } }
@@ -356,6 +367,7 @@ h3, .h3 { font-size: 1.5rem; letter-spacing: .02em; }
 .footer-minor { font-size: .92rem; }
 .brand-footer { display: inline-block; margin-bottom: .5rem; }
 .brand-footer .logo-mark { height: 120px; }
+.footer-tm { font-size: .8rem; opacity: .8; margin: .5rem 0 0; }
 .footer-base { border-top: 1px solid rgba(255,255,255,.15); margin-top: 2rem; padding-top: 1.25rem; font-size: .9rem; }
 
 /* Mobile contact bar */

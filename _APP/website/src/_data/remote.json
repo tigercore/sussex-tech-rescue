@@ -7,10 +7,26 @@
       "summary": "My main remote support tool. Open it, read me the 9-digit code, and once you say yes, I can see your screen.",
       "page": "https://www.splashtop.com/sos",
       "platforms": [
-        { "label": "Windows", "url": "https://www.splashtop.com/sos" },
-        { "label": "Mac", "url": "https://www.splashtop.com/sos" },
-        { "label": "iPhone or iPad", "hint": "Search the App Store for \"Splashtop SOS\"" },
-        { "label": "Android", "hint": "Search Google Play for \"Splashtop SOS\"" }
+        {
+          "label": "Windows",
+          "url": "https://www.splashtop.com/sos",
+          "icon": "brand-windows"
+        },
+        {
+          "label": "Mac",
+          "url": "https://www.splashtop.com/sos",
+          "icon": "brand-apple"
+        },
+        {
+          "label": "iPhone or iPad",
+          "hint": "Search the App Store for \"Splashtop SOS\"",
+          "icon": "tablet-smartphone"
+        },
+        {
+          "label": "Android",
+          "hint": "Search Google Play for \"Splashtop SOS\"",
+          "icon": "brand-android"
+        }
       ]
     },
     {
@@ -19,10 +35,26 @@
       "summary": "An alternative if Splashtop isn't suitable. Open it and read me your ID and the password it shows.",
       "page": "https://www.teamviewer.com/en/download/",
       "platforms": [
-        { "label": "Windows", "url": "https://www.teamviewer.com/en/download/windows/" },
-        { "label": "Mac", "url": "https://www.teamviewer.com/en/download/macos/" },
-        { "label": "iPhone or iPad", "hint": "Search the App Store for \"TeamViewer QuickSupport\"" },
-        { "label": "Android", "hint": "Search Google Play for \"TeamViewer QuickSupport\"" }
+        {
+          "label": "Windows",
+          "url": "https://www.teamviewer.com/en/download/windows/",
+          "icon": "brand-windows"
+        },
+        {
+          "label": "Mac",
+          "url": "https://www.teamviewer.com/en/download/macos/",
+          "icon": "brand-apple"
+        },
+        {
+          "label": "iPhone or iPad",
+          "hint": "Search the App Store for \"TeamViewer QuickSupport\"",
+          "icon": "tablet-smartphone"
+        },
+        {
+          "label": "Android",
+          "hint": "Search Google Play for \"TeamViewer QuickSupport\"",
+          "icon": "brand-android"
+        }
       ]
     }
   ]

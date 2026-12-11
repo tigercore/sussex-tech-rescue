@@ -1,0 +1,42 @@
+[
+ {
+  "icon": "brand-windows",
+  "name": "Windows",
+  "detail": "PCs and laptops"
+ },
+ {
+  "icon": "brand-apple",
+  "name": "Apple Mac",
+  "detail": "iMac and MacBook"
+ },
+ {
+  "icon": "tablet-smartphone",
+  "name": "iPhone and iPad",
+  "detail": "Apple phones and tablets"
+ },
+ {
+  "icon": "brand-android",
+  "name": "Android",
+  "detail": "Samsung and other phones and tablets"
+ },
+ {
+  "icon": "printer",
+  "name": "Printers",
+  "detail": "and scanners"
+ },
+ {
+  "icon": "router",
+  "name": "Wi-Fi",
+  "detail": "and broadband"
+ },
+ {
+  "icon": "tv",
+  "name": "Smart TVs",
+  "detail": "and streaming"
+ },
+ {
+  "icon": "speaker",
+  "name": "Smart speakers",
+  "detail": "Alexa and Google"
+ }
+]
