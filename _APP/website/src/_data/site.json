@@ -14,6 +14,8 @@
   "googleMaps": "https://maps.google.com/?cid=6377038136499278513",
   "googleReviews": "https://www.google.com/maps/place/Sussex+Tech+Rescue/@50.8212839,0.1173856,10z/data=!3m1!4b1!4m6!3m5!1s0xa43dbb80d4b3fff:0x587fca65ed2892b1!8m2!3d50.8217483!4d0.4470194!16s%2Fg%2F11p2ddvh4r",
   "_googleRatingNote": "Copied by hand from the Google listing on 11 Dec 2026. Only used until the Places API (src/_data/google.js) is switched on.",
+  "_featurableNote": "Public ID of the free Featurable feed of our Google reviews (featurable.com, widget > Embed > API). src/_data/google.js reads it at each build. Not a secret.",
+  "featurableWidgetId": "35d2bd4a-c3b4-4abb-9afb-fa8043827192",
   "googleRating": 5,
   "googleReviewCount": 6,
   "googleWriteReview": "https://search.google.com/local/writereview?placeid=ChIJ_z9LDbjbQwoRsZIo7WXKf1g",

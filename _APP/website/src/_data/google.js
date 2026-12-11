@@ -73,7 +73,8 @@ function readCache(maxHours) {
 
 // Free route (no Google Cloud card): Featurable (featurable.com) reads the Google Business Profile
 // and serves the reviews as a public JSON feed, refreshed by them every 48 hours. Set
-// FEATURABLE_WIDGET_ID (Featurable: widget > Embed > API) in Netlify and it takes priority.
+// featurableWidgetId in site.json (Featurable: widget > Embed > API; the FEATURABLE_WIDGET_ID
+// env var overrides it) and it takes priority over the Places API.
 const site = JSON.parse(fs.readFileSync(new URL("./site.json", import.meta.url), "utf8"));
 const handCopied = JSON.parse(fs.readFileSync(new URL("./reviews.json", import.meta.url), "utf8"));
 
@@ -113,12 +114,19 @@ async function fromFeaturable(id) {
 export default async function () {
   if (process.env.REVIEWS_PREVIEW) return sample;
 
-  const featurableId = process.env.FEATURABLE_WIDGET_ID;
+  const featurableId = process.env.FEATURABLE_WIDGET_ID || site.featurableWidgetId;
   if (featurableId) {
+    const local = process.env.NETLIFY !== "true";
+    const cached = local && readCache(CACHE_HOURS);
+    if (cached?.extra) return cached;
     try {
       const data = await fromFeaturable(featurableId);
       if (data.reviews.length && data.rating) {
         console.log(`[google reviews] Featurable: ${data.count} ratings, ${data.reviews.length} written reviews shown`);
+        if (local) {
+          fs.mkdirSync(".cache", { recursive: true });
+          fs.writeFileSync(CACHE_FILE, JSON.stringify({ savedAt: Date.now(), data }));
+        }
         return data;
       }
       console.warn("[google reviews] Featurable feed was empty, using the hand-copied reviews");
