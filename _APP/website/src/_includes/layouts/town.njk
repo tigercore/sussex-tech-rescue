@@ -51,6 +51,20 @@ layout: layouts/base.njk
 {% include "partials/pricing.njk" %}
 {% include "partials/reviews.njk" %}
 
+{%- set faqs = town.faqs %}
+{% include "partials/faqs.njk" %}
+{%- if town.faqs and town.faqs.length %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in town.faqs %}
+    { "@type": "Question", "name": {{ f.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+  ]
+}
+</script>
+{%- endif %}
+
 <section class="section" aria-labelledby="nearby-heading">
   <div class="container">
     <h2 id="nearby-heading">Nearby areas I cover</h2>

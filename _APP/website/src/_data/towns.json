@@ -68,13 +68,25 @@
     ],
     "lat": 50.8424,
     "lng": 0.4676,
-    "title": "Computer and laptop repair in Bexhill-on-Sea",
-    "h1": "Computer and laptop help in Bexhill-on-Sea",
-    "description": "Laptop and computer repair, plus Wi-Fi, printer, phone and tablet help at home in Bexhill. Free diagnosis, price agreed first. Call Ryan on 07734 779429.",
+    "title": "Computer repairs in Bexhill-on-Sea, at home",
+    "h1": "Computer repairs in Bexhill-on-Sea",
+    "description": "Computer, laptop and Mac repairs in Bexhill, plus iPhone and iPad screens. Home visits or free collect and return. Free diagnosis, price agreed first. Call Ryan on 07734 779429.",
     "sections": [
       {
-        "heading": "Laptop and computer repair in Bexhill",
-        "text": "Laptops that have become painfully slow, won't charge or have picked up a virus can usually be looked at in your own home, from Sidley to Cooden. Diagnosis is free, the price is agreed before I start, and if I can't fix it, you don't pay."
+        "heading": "Computer and laptop repairs in Bexhill",
+        "text": "Laptops and PCs that have become painfully slow, won't start, won't charge or have picked up a virus can usually be fixed in your own home, from Sidley to Cooden. Diagnosis is free, the price is agreed before I start, and if I can't fix it, you don't pay."
+      },
+      {
+        "heading": "Macs, iPads and iPhones too",
+        "text": "Not everything is a Windows PC. I repair and tune up MacBooks and iMacs, replace cracked iPhone and iPad screens, and set up new Apple devices with your photos, contacts and passwords moved across. If a part needs ordering, you'll know what it costs before I go ahead."
+      },
+      {
+        "heading": "Free collect and return, if you'd rather",
+        "text": "If you'd rather not have me working at the kitchen table, I can collect your computer, laptop or tablet from your home in Bexhill, fix it and bring it back, at no extra charge. Just ring to arrange a time that suits you."
+      },
+      {
+        "heading": "Looking for a new local computer person?",
+        "text": "If the place you used to take your computer to isn't around any more, I'm happy to pick up where they left off. Tell me what was done before and I'll take it from there. I can also get your files, photos and emails off an old machine and onto a new one."
       },
       {
         "heading": "Wi-Fi, printers and new devices",
@@ -83,6 +95,28 @@
       {
         "heading": "Scams and staying safe online",
         "text": "Had a worrying phone call, or clicked a link you weren't sure about? Ring me. I'll check your computer and accounts, put things right, and show you how to spot the next one."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much does a computer repair in Bexhill cost?",
+        "a": "Finding out what's wrong is free. I'll then tell you the price, including any parts, before I start, and you decide whether to go ahead. If I can't fix it, you don't pay."
+      },
+      {
+        "q": "Do you repair Macs, iPads and iPhones?",
+        "a": "Yes. As well as Windows PCs and laptops, I repair MacBooks and iMacs and replace cracked iPhone and iPad screens."
+      },
+      {
+        "q": "Is there somewhere in Bexhill I can drop my computer off?",
+        "a": "I don't have a shop in Bexhill, but I can come to you, or collect your computer from your home and bring it back once it's fixed, free of charge. If you're over in Eastbourne anyway, you can drop it off there by appointment."
+      },
+      {
+        "q": "How soon can you come out?",
+        "a": "Ring me and I'll give you the earliest slot I have. For software problems, remote help is often the quickest way to get sorted, and I can usually connect the same day."
+      },
+      {
+        "q": "Will I lose my files?",
+        "a": "I always back up what I can before doing anything major, and put everything back afterwards. If your old computer has died, I can often still get your photos and documents off it."
       }
     ]
   },
