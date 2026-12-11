@@ -1,11 +1,19 @@
-{#- Set formProblem / formTown before including to preselect options. -#}
+{#- Set formProblem / formTown before including to preselect options.
+    A page can reword this panel with bookHeading, bookIntro (a list of paragraphs, HTML allowed),
+    bookMessageLabel and bookPlaceholder in its front matter. -#}
 <section class="section section-sea" id="book" aria-labelledby="book-heading">
   <div class="container book-grid">
     <div class="book-intro">
       <p class="eyebrow">Get in touch</p>
-      <h2 id="book-heading">Tell me what's wrong</h2>
+      <h2 id="book-heading">{{ bookHeading or "Tell me what's wrong" }}</h2>
+      {%- if bookIntro %}
+      {%- for para in bookIntro %}
+      <p>{{ para | safe }}</p>
+      {%- endfor %}
+      {%- else %}
       <p><strong>Not sure what's wrong? That's absolutely fine.</strong> Just describe what you're experiencing and I'll take it from there. No technical knowledge needed.</p>
       <p>Fill in this short form and I'll ring you back to find a time that suits. {{ site.replyPromise }}</p>
+      {%- endif %}
       <p>Prefer to talk? Give me a ring or send a WhatsApp message.</p>
       <div class="btn-row">
         <a href="tel:{{ site.phoneLink }}" class="btn btn-light">Call {{ site.phone }}</a>
@@ -58,8 +66,8 @@
         </select>
       </div>
       <div class="field">
-        <label for="f-msg-{{ page.fileSlug }}">What's the problem? <span class="optional">(in your own words)</span></label>
-        <textarea id="f-msg-{{ page.fileSlug }}" name="message" rows="4" placeholder="Write it however you like. For example: my laptop has become very slow and a message keeps popping up"></textarea>
+        <label for="f-msg-{{ page.fileSlug }}">{{ bookMessageLabel or "What's the problem?" }} <span class="optional">(in your own words)</span></label>
+        <textarea id="f-msg-{{ page.fileSlug }}" name="message" rows="4" placeholder="{{ bookPlaceholder or 'Write it however you like. For example: my laptop has become very slow and a message keeps popping up' }}"></textarea>
       </div>
       <button type="submit" class="btn btn-accent btn-block">Send message</button>
       <p class="small">I only use your details to reply to you. See my <a href="/privacy/">privacy notice</a>.</p>

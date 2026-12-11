@@ -40,6 +40,6 @@ layout: layouts/base.njk
 </section>
 
 {% if showPricing != false %}{% include "partials/pricing.njk" %}{% endif %}
-{% include "partials/reviews.njk" %}
+{% if showReviews != false %}{% include "partials/reviews.njk" %}{% endif %}
 {% include "partials/faqs.njk" %}
 {% include "partials/booking.njk" %}

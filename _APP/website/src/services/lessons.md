@@ -6,6 +6,14 @@ eyebrow: Tech lessons
 heading: One-to-one tech lessons at home. No homework.
 lede: Want to actually understand the thing, not just have it fixed? I'll sit with you at your kitchen table (or your office) and teach you, one-to-one, in plain English, at whatever pace suits you. Complete beginners and older learners are very welcome.
 formProblem: Tech lessons
+bookHeading: Tell me what you'd like to learn
+bookIntro:
+  - "<strong>Not sure where to start? That's absolutely fine.</strong> Just tell me what you'd like to be able to do, or what's been frustrating you, and we'll take it from there. No experience needed."
+  - "Fill in this short form and I'll ring you back for a friendly chat about what you need. From there I'll suggest a plan that suits you, with a clear price before we start, and no pressure to book. I aim to reply within a couple of hours during opening times."
+bookMessageLabel: What would you like to learn?
+bookPlaceholder: "Write it however you like. For example: I'd like to video call my grandchildren and keep my photos safe"
+showPricing: false
+showReviews: false
 chips: ["One-to-one", "At your home or office", "Notes to keep"]
 problemsHeading: Things people ask me to teach
 problems:
@@ -19,7 +27,9 @@ faqs:
   - q: "I'm a complete beginner. Is that OK?"
     a: "More than OK. Plenty of my lessons start with switching it on. There's no such thing as a silly question."
   - q: "How long is a lesson?"
-    a: "Whatever suits you. Most people like an hour, but I charge per 30 minutes, so a short lesson costs a short price."
+    a: "Whatever suits you. Most people find an hour about right, but some like a shorter session, or a longer one with a cup of tea in the middle. We'll work out what's best when we talk."
+  - q: "How much do lessons cost?"
+    a: "It depends on what you'd like to learn and how many sessions feel right, so I'll talk it through with you first and give you a clear price before we start. No surprises, and no pressure to book more than you need."
   - q: "Can you teach me on my own device?"
     a: "Yes, and that's the best way. You learn on the exact phone, tablet or computer you'll be using after I've gone."
   - q: "Will I remember it all?"
@@ -32,4 +42,8 @@ faqs:
 3. **You do the clicking.** I explain, you try it. That's how it sticks.
 4. **Notes to keep.** I leave simple step-by-step notes for later.
 
-Lessons are charged at my normal rate, per 30 minutes. Want a few sessions to build up your confidence? Just say, and we'll book them in.
+## Let's talk about what you need
+
+Everyone learns differently, so I don't do one-size-fits-all lessons. Give me a ring or send a message and tell me what you'd like to be able to do. We'll have a chat about where you're starting from and where you'd like to get to.
+
+From there, I'll suggest a plan that suits you, whether that's a single session to get you going or a few lessons to build your confidence step by step. I'll give you a clear, fair price before we start, so you know exactly where you stand.
